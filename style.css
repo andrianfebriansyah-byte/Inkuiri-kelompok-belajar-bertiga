@@ -1,0 +1,230 @@
+/* ===== STYLE UTAMA ===== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f7f1;
+    margin: 0;
+    padding: 0;
+    color: #263b2b;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #2e787d;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+    font-size: 30px;
+}
+
+header p {
+    margin: 0;
+    font-size: 18px;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    width: 60%;
+    max-width: 970px;
+    margin: 60px auto 30px;
+}
+
+/* ===== FORM CARD ===== */
+.form-card {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+/* ===== JUDUL FORM ===== */
+h2 {
+    color: #2e7d75;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+/* ===== FORM GROUP ===== */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* ===== LABEL ===== */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* ===== INPUT, SELECT, TEXTAREA ===== */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 14px;
+    box-sizing: border-box;
+    border: 1px solid #b8cdbb;
+    border-radius: 8px;
+    font-size: 18px;
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== EFEK INPUT ===== */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #81c7bb;
+    border-color: #2e717d;
+}
+
+/* ===== TEXTAREA ===== */
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+/* ===== INPUT FILE ===== */
+input[type="file"] {
+    font-size: 15px;
+}
+
+/* ===== TOMBOL SUBMIT ===== */
+.btn-submit {
+    margin-top: 10px;
+    padding: 14px 25px;
+    background-color: #2e7d7c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* ===== EFEK HOVER TOMBOL ===== */
+.btn-submit:hover {
+    background-color: #1b405e;
+}
+
+/* ===== DAFTAR HASIL BELAJAR ===== */
+.list-section {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+/* ===== JUDUL DAFTAR ===== */
+h3 {
+    color: #2e787d;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* ===== ITEM HASIL BELAJAR ===== */
+.list-item {
+    background-color: #f0f7f1;
+    padding: 20px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border-left: 5px solid #2e6d7d;
+}
+
+/* ===== BADGE MAPEL ===== */
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    color: white;
+}
+
+/* ===== WARNA BADGE ===== */
+.badge-ipas {
+    background-color: #2e7d32;
+}
+
+.badge-sejarah {
+    background-color: #1976d2;
+}
+
+.badge-pkn {
+    background-color: #ef8f22;
+}
+
+/* ===== JUDUL KARYA ===== */
+.list-item h4 {
+    color: #26363b;
+    margin: 12px 0;
+    font-size: 19px;
+}
+
+/* ===== INFORMASI SISWA ===== */
+.meta {
+    color: #617374;
+    font-size: 14px;
+}
+
+/* ===== DESKRIPSI KARYA ===== */
+.desc {
+    color: #263a3b;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #617474;
+    font-size: 14px;
+}
+
+/* ===== RESPONSIVE HP ===== */
+@media (max-width: 600px) {
+    .container {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .form-card,
+    .list-section {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+    label {
+        font-size: 16px;
+    }
+
+    input,
+    select,
+    textarea {
+        font-size: 15px;
+    }
+
+    .btn-submit {
+        font-size: 15px;
+    }
+}
