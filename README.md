@@ -1,1 +1,0 @@
-# Inkuiri-kelompok-belajar-bertiga
