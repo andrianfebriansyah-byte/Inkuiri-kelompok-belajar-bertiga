@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Hasil Belajar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>Web Repositori Hasil Belajar Kelas X</h1>
+    <p>Integrasi Materi Pengelolaan Sampah</p>
+</header>
+
+    <div class="container">
+        <!-- Bagian Form Utama -->
+        <div class="form-card">
+            <h2>Upload Hasil Belajar</h2>
+
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="nama">Nama Murid:</label>
+                    <input type="text" id="nama" placeholder="Tuliskan nama lengkap">
+                </div>
+
+                <div class="form-group">
+                    <label for="kelas">Kelas:</label>
+                    <input type="text" id="kelas" placeholder="Contoh: X PPLG 2">
+                </div>
+
+                <div class="form-group">
+                    <label for="mapel">Mata Pelajaran:</label>
+                    <select id="mapel">
+                        <option value="">-- Pilih Mata Pelajaran --</option>
+                        <option value="ipas">PIPAS</option>
+                        <option value="sejarah">Sejarah</option>
+                        <option value="pkn">PPKN</option>
+                        <option value="indo">Bahasa Indonesia</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="judul">Judul Tugas / Ringkasan Materi:</label>
+                    <input type="text" id="judul" placeholder="Tuliskan judul/topik mengenai materi">
+                </div>
+
+                <div class="form-group">
+                    <label for="catatan">Hasil Pemahaman / Catatan Belajar:</label>
+                    <textarea id="catatan" rows="3" placeholder="Tuliskan pemahaman kamu tentang materi ini..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="file">Unggah Berkas/Foto Hasil Karya:</label>
+                    <input type="file" id="file">
+                </div>
+
+                <button type="submit" class="btn-submit">Simpan & Display Karya</button>
+            </form>
+        </div>
+
+        <!-- Bagian Daftar Hasil Belajar -->
+        <div class="list-section">
+            <h3>Daftar Hasil Belajar Siswa</h3>
+
+            <!-- Item 1 -->
+            <div class="list-item">
+                <span class="badge badge-ipas">PIPAS</span>
+                <h4>Analisis Dampak Sampah Plastik terhadap Lingkungan</h4>
+                <p class="meta">Oleh: Andrian Febriansyah | Kelas: X PPLG 2</p>
+                <p class="desc">Hasil pemilahan sampah dibagi berdasarkan warna tempat sampah, yaitu:
+                                1. Hijau (Organik): Untuk sampah yang mudah terurai, seperti sisa makanan, daun, dan kulit buah.
+                                2. Kuning (Anorganik): Untuk sampah yang dapat didaur ulang, seperti botol plastik, kaleng, dan kemasan.
+                                3. Merah (B3): Untuk sampah berbahaya, seperti baterai, lampu bekas, dan bahan kimia..</p>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="list-item">
+                <span class="badge badge-sejarah">MTK</span>
+                <h4>Statistik pengelolaan disekolah SMK Wikrama Bogor </h4>
+                <p class="meta">Oleh: Ahmad Fajriansyah | Kelas: X PPLG 2</p>
+                <p class="desc">Statistik pengelolaan sampah di sekolah dapat menjelaskan bagaimana sampah dipilah berdasarkan jenis dan warna tempat sampah. Tujuannya agar sampah lebih mudah dikelola, dimanfaatkan kembali, dan mengurangi pencemaran lingkungan.
+                                Untuk membuat statistik yang sesuai dengan kondisi SMK Wikrama Bogor, diperlukan data jumlah sampah yang dikumpulkan atau dipilah di sekolah.
+                                Berdasarkan informasi yang ditemukan, SMK Wikrama Bogor memiliki perhatian terhadap pengelolaan lingkungan dan memperoleh nilai 98,0 pada aspek Pengelolaan Sampah dalam rapor PBLHS sekolah..</p>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="list-item">
+                <span class="badge badge-pkn">PP</span>
+                <h4>Tinjauan Etika dan Kewajiban Lingkungan dalam Perundang-undangan</h4>
+                <p class="meta">Oleh: Asahi Matthew | Kelas: X PPLG 2</p>
+                <p class="desc">Menjaga kebersihan lingkungan merupakan tanggung jawab setiap orang, termasuk seluruh warga SMK Wikrama Bogor. Setiap individu memiliki kewajiban untuk membuang sampah pada tempatnya, memilah sampah berdasarkan jenisnya, serta mengurangi penggunaan plastik.
+                                Hal ini sesuai dengan UU No. 18 Tahun 2008 tentang Pengelolaan Sampah, yang mengatur bahwa masyarakat wajib mengurangi dan menangani sampah dengan cara yang berwawasan lingkungan.</p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            &copy; 2025-2026 Jurusan PPLG - Proyek Pengelolaan Sampah | Hasil Karya Pengumpulan Sampah
+        </div>
+    </div>
+</body>
+</html>
